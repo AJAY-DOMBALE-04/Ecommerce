@@ -1,5 +1,8 @@
 {
-  "version": 2,
-  "builds": [
+  "rewrites": [
     {
-      "src": "package
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
